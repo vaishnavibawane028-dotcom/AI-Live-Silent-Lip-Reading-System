@@ -1,0 +1,8 @@
+﻿.venv/
+.venv-avsr/
+.venv-avsr311/
+__pycache__/
+*.pyc
+*.pth
+*.ckpt
+.ipynb_checkpoints/
